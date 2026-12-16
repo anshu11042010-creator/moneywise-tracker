@@ -1,0 +1,6 @@
+{
+  "name": "MoneyWise",
+  "description": "Smart Pocket Money & Savings Tracker for managing daily income, expenses, budgets, savings goals, and personalized money coaching locally.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
