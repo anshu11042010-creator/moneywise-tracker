@@ -3,7 +3,7 @@
 > **Built by:** Anshu Kumar  
 > **Event:** upGrad School of Technology — Ignite AI Buildathon (IAIB) 2026  
 > **Problem Statement:** Problem Statement 01 — Financial Literacy  
-> **Live Demo:** _Add your deployed Vercel URL here (e.g. `https://moneywise.vercel.app`)_
+> **Live Demo:** [ https://moneywise-tracker-five.vercel.app ]
 
 MoneyWise is a privacy-first, browser-based personal finance and pocket money tracker built to help students and young earners build everyday financial literacy. It combines a verified financial calculation engine, interactive savings projections, milestone badges, visual analytics, and a built-in multilingual Local Financial Coach—running **100% in the browser** with no login, no backend server, and no external API keys.
 
