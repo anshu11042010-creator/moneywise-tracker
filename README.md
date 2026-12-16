@@ -51,7 +51,9 @@ Many students and first-time earners struggle to track small daily expenses, sep
 
 | Dashboard & Badges | Savings Goals & What-If Simulator | Money Coach & Chat History |
 | :---: | :---: | :---: |
-| ![MoneyWise Dashboard](./screenshots/dashboard.png) | ![MoneyWise Savings Goals](./screenshots/goals.png) | ![MoneyWise Money Coach](./screenshots/coach.png) |
+
+| ![MoneyWise Dashboard](./dashboard.png) | ![MoneyWise Savings Goals](./goals.png) | ![MoneyWise Money Coach](./coach.png) |
+
 
 ---
 
